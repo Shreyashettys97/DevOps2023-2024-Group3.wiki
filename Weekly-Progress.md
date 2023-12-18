@@ -1,0 +1,1 @@
+Member has to update the weekly progress they do as part of this project
